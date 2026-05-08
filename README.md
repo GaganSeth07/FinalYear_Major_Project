@@ -39,13 +39,13 @@ A Business Intelligence and Analytics platform developed using Python, MySQL, Po
 ## 🔄 System Workflow
 
 Excel Files
-↓
+->
 Python ETL Pipelines
-↓
+->
 MySQL Database
-↓
+->
 Power BI Dashboards
-↓
+->
 Streamlit Analytics Platform
 
 ## ▶️ Run Application
